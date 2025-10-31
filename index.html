@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Treats Cake Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="https://img.freepik.com/premium-vector/sweet-pastries-cake-bakery-shop-logo_807399-1054.jpg?w=900" alt="Cake Shop Logo">
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#cakes">Cakes</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <div class="cart" onclick="toggleCart()">
+      🛒 Cart <span class="cart-count" id="cart-count">0</span>
+      <div class="cart-dropdown" id="cart-dropdown">
+        <h4>Your Cart</h4>
+        <ul id="cart-items"></ul>
+        <p id="cart-total"></p>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Home / Slideshow -->
+<!-- Banner Image -->
+<section class="banner" id="home">
+  <img src="https://thumbs.dreamstime.com/b/word-cake-written-flour-cookie-cutters-white-shape-heart-concept-baking-47886798.jpg" alt="Cake Banner">
+</section>
+
+
+<!-- Products -->
+<section class="products" id="cakes">
+  <h2>Our Cakes</h2>
+  <div class="product-card">
+    <img src="https://bing.com/th?id=OSK.323db846c6b59861a8637804d9c57a51" alt="Chocolate Cake">
+    <h3>Chocolate Cake</h3>
+    <p>₹500</p>
+    <button onclick="addToCart('Chocolate Cake', 500)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://bing.com/th?id=OSK.75bbe5adb8d754bcfc81d4d185c68086" alt="Strawberry Cake">
+    <h3>Strawberry Cake</h3>
+    <p>₹600</p>
+    <button onclick="addToCart('Strawberry Cake', 600)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.shugarysweets.com/wp-content/uploads/2021/06/vanilla-cake-sprinkles.jpg" alt="Vanilla Cake">
+    <h3>Vanilla Cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Vanilla Cake', 550)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/red-velvet-cake-1658850950.webp" alt="Red velvet cake">
+    <h3>Red velvet cake</h3>
+    <p>₹500</p>
+    <button onclick="addToCart('Red velvet cake', 500)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/pineapple-upside-down-cake-1658850950.webp" alt="Pineapple upside-down cake">
+    <h3>Pineapple upside-down cake</h3>
+    <p>₹600</p>
+    <button onclick="addToCart('Pineapple upside-down cake', 600)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/black-forest-cake-1658850950.webp" alt="Black Forest cake">
+    <h3>Black Forest cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Black Forest cake', 550)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/coffee-cake-1658850950.webp" alt="Coffee cake">
+    <h3>Coffee cake</h3>
+    <p>₹500</p>
+    <button onclick="addToCart('Coffee cake', 500)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/pound-cake-1658850950.webp" alt="Pound cake">
+    <h3>Pound cake</h3>
+    <p>₹600</p>
+    <button onclick="addToCart('Pound cake', 600)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/carrot-cake-1658850950.webp" alt="Carrot cake">
+    <h3>Carrot cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Carrot cake', 550)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/brooklyn-blackout-cake-1748012927.webp" alt="Brooklyn blackout cake">
+    <h3>Brooklyn blackout cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Brooklyn blackout cake', 500)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/cheesecake-1658850950.webp" alt="Cheesecake">
+    <h3>Cheesecake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Cheesecake', 550)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/mille-crepes-cake-1658850950.webp" alt="Mille crepes cake">
+    <h3>Mille crepes cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Mille crepes cake', 450)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/icebox-cake-1658855410.webp" alt="Icebox cake">
+    <h3>Icebox cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Icebox cake', 550)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/honey-cake-1658855410.webp" alt="Honey cake">
+    <h3>Honey cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Honey cake', 550)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/fruitcake-1748012932.webp" alt="Fruitcake-">
+    <h3>Fruitcake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Fruitcake', 550)">Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://www.tastingtable.com/img/gallery/30-types-of-cake-explained/marble-cake-1748012933.webp" alt="marble  Cake">
+    <h3>Marble cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('marble Cake', 500)">Add to Cart</button>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+  <h2>About Us</h2>
+  <p>
+    Welcome to Sweet Treats Cake Shop! 🎂  
+    We specialize in delicious, freshly baked cakes for all occasions – birthdays, weddings, parties, or just a sweet craving.  
+    Our passion is to bring happiness to every celebration with our handmade treats.
+  </p>
+</section>
+
+<script>
+  let cart = [];
+
+  function addToCart(name, price) {
+    cart.push({name, price});
+    updateCart();
+  }
+
+  function updateCart() {
+    const cartItems = document.getElementById('cart-items');
+    const cartCount = document.getElementById('cart-count');
+    const cartTotal = document.getElementById('cart-total');
+
+    cartItems.innerHTML = '';
+    let total = 0;
+    cart.forEach((item, index) => {
+      const li = document.createElement('li');
+      li.innerHTML = `${item.name} - ₹${item.price} <button onclick="removeItem(${index})">x</button>`;
+      cartItems.appendChild(li);
+      total += item.price;
+    });
+    cartCount.textContent = cart.length;
+    cartTotal.textContent = total ? `Total: ₹${total}` : '';
+  }
+
+  function removeItem(index) {
+    cart.splice(index, 1);
+    updateCart();
+  }
+
+  function toggleCart() {
+    const dropdown = document.getElementById('cart-dropdown');
+    dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+  }
+
+  // Close cart when clicking outside
+  window.addEventListener('click', function(e) {
+    const cart = document.querySelector('.cart');
+    const dropdown = document.getElementById('cart-dropdown');
+    if (!cart.contains(e.target)) {
+      dropdown.style.display = 'none';
+    }
+  });
+</script>
+
+<!-- Footer / Contact -->
+<footer id="contact">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Cake Shop</h3>
+      <p>Your one-stop shop for cute and delicious cakes!</p>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">🏠 Home</a></li>
+        <li><a href="#cakes">🎂 Products</a></li>
+        <li><a href="#about">ℹ️ About</a></li>
+        <li><a href="#contact">📞 Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact Us</h3>
+      <p>📍 123 Sweet Street, Your City</p>
+      <p>📞 +91 9876543210</p>
+      <p>✉️ cakeshop@email.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Cake Shop | Designed with ❤️</p>
+  </div>
+</footer>
+</body>
+</html>
